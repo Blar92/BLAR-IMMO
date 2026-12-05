@@ -1,0 +1,52 @@
+{
+ "home": {
+  "path": "/",
+  "title": "BLAR-IMMO — Gestion locative en ligne à Courbevoie et en Île-de-France",
+  "desc": "BLAR-IMMO, agence immobilière 100% en ligne à Courbevoie. Gestion locative, conseil patrimonial et investissement immobilier en Île-de-France."
+ },
+ "services": {
+  "path": "/services/",
+  "title": "Services : gestion locative, conseil patrimonial, investissement | BLAR-IMMO",
+  "desc": "Gestion locative clé en main, conseil et stratégie patrimoniale, accompagnement à l'investissement immobilier en Île-de-France. Agence 100% en ligne basée à Courbevoie."
+ },
+ "simulator": {
+  "path": "/simulateur-indexation-loyer/",
+  "title": "Simulateur d'indexation de loyer gratuit (IRL, ILC, ILAT, ICC) | BLAR-IMMO",
+  "desc": "Calculez gratuitement la révision de votre loyer (habitation, commerce, bureaux) avec les indices INSEE et téléchargez le justificatif en PDF."
+ },
+ "partners": {
+  "path": "/partenaires/",
+  "title": "Partenaires : notaires, courtiers, artisans, agences | BLAR-IMMO",
+  "desc": "Le réseau de professionnels qualifiés de BLAR-IMMO : notaires, courtiers en crédit, entreprises de travaux et agences partenaires en Île-de-France."
+ },
+ "about": {
+  "path": "/a-propos/",
+  "title": "À propos : agence immobilière de gestion 100% en ligne | BLAR-IMMO",
+  "desc": "BLAR-IMMO est une agence immobilière de gestion 100% en ligne, basée à Courbevoie : transparence, rigueur et performance pour votre patrimoine."
+ },
+ "contact": {
+  "path": "/contact/",
+  "title": "Contact et prise de rendez-vous | BLAR-IMMO Courbevoie",
+  "desc": "Contactez BLAR-IMMO à Courbevoie : premier échange offert, sans engagement, réponse sous 48h ouvrées."
+ },
+ "mentions": {
+  "path": "/mentions-legales/",
+  "title": "Mentions légales | BLAR-IMMO",
+  "desc": "Mentions légales de BLAR-IMMO : éditeur, hébergeur, carte professionnelle, garantie financière et assurance RC Pro."
+ },
+ "cgv": {
+  "path": "/conditions-generales/",
+  "title": "Conditions générales de vente et de services | BLAR-IMMO",
+  "desc": "Conditions générales de vente et de services de BLAR-IMMO : honoraires, durée des mandats, rétractation, responsabilité et médiation."
+ },
+ "privacy": {
+  "path": "/politique-de-confidentialite/",
+  "title": "Politique de confidentialité | BLAR-IMMO",
+  "desc": "Comment BLAR-IMMO collecte, utilise et protège vos données personnelles (RGPD) et comment exercer vos droits."
+ },
+ "cookies": {
+  "path": "/politique-cookies/",
+  "title": "Politique de cookies | BLAR-IMMO",
+  "desc": "Les cookies utilisés (ou non) sur le site BLAR-IMMO et comment gérer votre consentement."
+ }
+}
