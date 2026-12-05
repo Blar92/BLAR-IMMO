@@ -2,4 +2,5 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/yoge6637/public_html/
-    - /bin/cp index.html $DEPLOYPATH
+    - /bin/cp index.html robots.txt sitemap.xml $DEPLOYPATH
+    - /bin/cp -R assets fonts services simulateur-indexation-loyer partenaires a-propos contact mentions-legales conditions-generales politique-de-confidentialite politique-cookies $DEPLOYPATH
